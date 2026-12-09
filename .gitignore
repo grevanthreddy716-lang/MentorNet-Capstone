@@ -1,0 +1,12 @@
+/target/
+/work/
+*.log
+.env
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Local tunnel utility and runtime logs
+/tools/cloudflared.exe
+/tools/tunnel*.log
